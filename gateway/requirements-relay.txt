@@ -1,0 +1,8 @@
+# PawTrace · 仅供授权评审，未经书面授权禁止商用 · PT-7217553a74515b79
+fastapi>=0.116.1,<1
+uvicorn>=0.35,<1
+certifi
+numpy>=2,<3
+opencv-python-headless>=4.10,<6
+Pillow>=11.3,<13
+onnxruntime>=1.22,<2

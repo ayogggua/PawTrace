@@ -1,0 +1,25 @@
+# PawTrace · 仅供授权评审，未经书面授权禁止商用 · PT-2e217c00a93c2336
+id: pawtrace_review
+name: PawTrace Review
+name[zh]: 多宠观察员（评审版）
+version: 0.7.0
+icon: icon.png
+author: PawTrace
+desc: Offline pet enrollment and recognition, private scene descriptions
+desc[zh]: 猫狗身份、行为与情绪识别，离线建档与自由解读
+files:
+  - app.yaml
+  - icon.png
+  - main.py
+  - client.py
+  - stream.py
+  - terminal.py
+  - modes.py
+  - profiles.py
+  - edge.py
+  - linked.py
+  - tracking.py
+  - ax_detector.py
+  - enrollment.py
+  - v2_features.py
+  - journal.py
